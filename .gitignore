@@ -1,0 +1,29 @@
+# Maven
+target/
+*.jar
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.settings/
+.project
+.classpath
+
+# Node / Vite
+node_modules/
+dist/
+
+# Env & secrets
+.env
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+*.db
+*.mv.db
+uploads/
